@@ -35,7 +35,7 @@ $param['total'] = 50; //Note a maximum of 50 records can be called at each reque
 ```php
 <?php
 include "vendor/autoload.php";
-use Narnoo\Media\Media;
+use Narnoo\Operator\Operator;
 
 $token 		= "xxxxxxxxxxxxxx";
 $request 	= new Media();
