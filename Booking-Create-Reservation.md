@@ -11,8 +11,8 @@ array (
   array (
     'First Name' => 'James',
     'Last Name' => 'Wells',
-    'Email' => 'wellzie.james@gmail.com',
-    'Phone' => '0412194550',
+    'Email' => 'james@gmail.com',
+    'Phone' => '0411234560',
     'Country' => 'Australia',
   ),
   'payment' => 
@@ -91,7 +91,7 @@ array (
         1 => 
         array (
           'label' => 'Mobile',
-          'value' => '0412194550',
+          'value' => '0411234560',
         ),
       ),
     ),
