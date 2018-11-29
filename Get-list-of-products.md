@@ -22,7 +22,7 @@ print_r($data);
 echo "</pre>";
 ?>
 ```
-1. You must have previously connected with the operator to see a result
+1. Token owner must have previously connected with the operator to see a result
 
 ** Token owner's product list
 
