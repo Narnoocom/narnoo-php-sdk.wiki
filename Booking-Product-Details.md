@@ -1,6 +1,6 @@
 # Get the bookable product details
 
-This returns any booking codes that are need to make availability or reservation calls
+This returns the **booking code** that are need to make availability or reservation calls.
 
 ```php
 
