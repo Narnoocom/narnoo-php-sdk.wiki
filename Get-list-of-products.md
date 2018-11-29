@@ -26,7 +26,7 @@ echo "</pre>";
 
 ** Token owner's product list
 
-By leaving out the operator value the call will return the token owners products.
+By leaving out the $param['operator'] value the call will return the token owners products.
 
 ```php
 <?php
