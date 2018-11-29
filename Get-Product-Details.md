@@ -29,7 +29,7 @@ use Narnoo\Product\Product;
 $token 		= "xxxxxxxxxxxxxxx";
 $request 	= new Product();
 $request->setToken($token);
-$productId 	= 90696290;
+$productId 	= 2598746;
 $data 		= $request->getProductDetails( $productId );
 
 
