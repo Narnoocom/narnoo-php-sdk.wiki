@@ -1,4 +1,4 @@
-# Get Connected businesses
+# Get a list of connected businesses
 
 Get a list of businesses which the token owner is following.
 
