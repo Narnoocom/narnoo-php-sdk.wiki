@@ -2,6 +2,8 @@
 
 Get a list of businesses which the token owner is following.
 
+> These are the businesses that the token owner can interact it.
+
 ```php
 <?php
 include "vendor/autoload.php";
@@ -19,7 +21,7 @@ echo "</pre>";
 ?>
 ```
 
-##Paging
+## Paging
 Paging is provided for this API call
 
 ```php
