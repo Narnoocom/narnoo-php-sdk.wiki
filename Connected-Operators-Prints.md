@@ -30,7 +30,7 @@ $param['page']  = 1;
 $param['total'] = 50; //Note a maximum of 50 records can be called at each request
 ```
 
-## Get token owners image details
+## Get print details
 
 ```php
 <?php
