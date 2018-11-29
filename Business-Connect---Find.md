@@ -37,8 +37,8 @@ $request 	= new Connect();
 $request->setToken($token);
 $loc['latitude']  = '167';
 $loc['longitude'] = '-16';
-$value['page]     = 1;
-$value['total]    = 50;
+$value['page']     = 1;
+$value['total']    = 50;
 $data 		= $request->findBusinesses($value,$loc);
 
 
