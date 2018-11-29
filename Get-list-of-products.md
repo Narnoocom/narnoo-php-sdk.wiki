@@ -46,3 +46,11 @@ echo "</pre>";
 ```
 
 >Only Operators have product listings
+
+##Paging
+Paging is provided for this API call
+
+```php
+$param['page']  = 1;
+$param['total'] = 50; //Note a maximum of 50 records can be called at each request
+```
