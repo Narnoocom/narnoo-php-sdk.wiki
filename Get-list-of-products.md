@@ -1,6 +1,6 @@
 # Get List Of Products
 
-This call returns the list of products that belong to the **token** owner or any operator that they are connected with.
+This call returns the list of products that belong to the **token** owner or any operator that the token owner is connected with.
 
 ** Connected Operator product list
 To return the list of connected operator products you need to pass over the operator ID.
