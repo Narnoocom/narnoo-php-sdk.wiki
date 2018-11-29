@@ -24,7 +24,7 @@ echo "</pre>";
 ```
 1. Token owner must have previously connected with the operator to see a result
 
-** Token owner's product list
+## Token owner's product list
 
 By leaving out the $param['operator'] value the call will return the token owners products.
 
